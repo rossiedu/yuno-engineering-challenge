@@ -1,0 +1,11 @@
+data/raw/transactions.csv
+data/solara.duckdb
+data/anomalies.csv
+data/hypotheses.json
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+__pycache__/
+*.pyc
+.env
+.venv/

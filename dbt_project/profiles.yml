@@ -1,0 +1,7 @@
+solara:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('SOLARA_DB_PATH', '../data/solara.duckdb') }}"
+      threads: 4

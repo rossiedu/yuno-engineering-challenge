@@ -1,0 +1,30 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Raw transaction data loaded from CSV into DuckDB's raw schema"
+    tables:
+      - name: transactions
+        description: "Raw payment transaction events from Solara Market"
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+          - name: created_at
+            description: "Timestamp when the transaction was created (string, cast in staging)"
+          - name: country
+            description: "Country where the transaction originated (Brazil, Colombia, Mexico)"
+          - name: psp
+            description: "Payment Service Provider (PSP-Alpha, PSP-Beta, PSP-Gamma, PSP-Delta)"
+          - name: payment_method
+            description: "Payment method used (Credit Card, Debit Card, PIX, PSE, OXXO)"
+          - name: status
+            description: "Final transaction status (Captured, Authorized, Declined, Failed)"
+          - name: amount
+            description: "Transaction amount in local currency"
+          - name: currency
+            description: "ISO currency code (BRL, COP, MXN)"
+          - name: customer_id
+            description: "Customer identifier"
+          - name: error_code
+            description: "Error code if transaction was declined or failed, empty otherwise"
